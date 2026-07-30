@@ -6,7 +6,12 @@ pipeline{
     }
     stages{
         stage("Check node version"){
-            sh "node --version"
+            steps{
+                script{
+                    sh "node --version"
+                }
+            }
+
         }
     }
 }
